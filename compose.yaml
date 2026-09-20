@@ -30,7 +30,8 @@ services:
       - "853:853/tcp"
       - "3000:3000/tcp"
     networks:
-      - dns_network
+      dns_network:
+        ipv4_address: 172.19.0.3
     depends_on:
       - unbound
 
