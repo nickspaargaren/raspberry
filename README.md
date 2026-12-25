@@ -1,4 +1,4 @@
-Home / Raspberry Pi setup.
+Home / server setup.
 
 ## Services
 
@@ -8,7 +8,7 @@ Home / Raspberry Pi setup.
 
 ## How to
 
-Check out this repository to your Raspberry Pi and run:
+Clone this repository to your server and run:
 
 ```bash
 docker compose up -d
@@ -16,10 +16,10 @@ docker compose up -d
 
 After starting the docker containers, configure AdGuard Home:
 
-1. Open the AdGuard dashboard (Raspberry Pi address)
+1. Open the AdGuard dashboard (server address)
 2. Navigate to **Settings > DNS settings > Upstream DNS servers**
 3. Add `172.19.0.2` for recursive DNS (Unbound)
 
 ## Router
 
-Set your router's (or device's) DNS to the Raspberry Pi's IP address and disable ipv6.
+Set your router's (or device's) DNS to the server's IP address and disable ipv6.
