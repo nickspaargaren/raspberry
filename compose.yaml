@@ -1,7 +1,7 @@
 services:
   homeassistant:
     container_name: homeassistant
-    image: "homeassistant/home-assistant:2026.9"
+    image: "homeassistant/home-assistant:2026.12"
     volumes:
       - /config_homeassistant:/config
       - /etc/localtime:/etc/localtime:ro
